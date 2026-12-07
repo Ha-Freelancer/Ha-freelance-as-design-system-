@@ -1,2 +1,14 @@
-# Ha-freelance-as-design-system-
-Welcome to Ha Freelancer Design System Studio. Explore modern design solutions, reusable components and creative digital experiences. Discover how design systems make websites consistent, scalable and user-friendly.
+# Ha Freelance as Designer System Studio
+
+A responsive studio site for type, colour, and soft shadow.
+
+The navigation uses the HA lockup. Pages cover the homepage, blog, typography scale (display at 4rem / 64px), shadow rules, and the brand colour palette.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+The dev server listens on port 8080.
